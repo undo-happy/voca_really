@@ -1,0 +1,25 @@
+# Logs
+*.log
+*.txt
+
+# Checkpoints
+*checkpoint*.json
+
+# Python cache
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Temporary files
+*.tmp
+*.pcm
+Untitled
+screen.png
+*.zip
+
+# Large downloads
+continue_search.log
+csat_*.log
+toeic_*.log
+*_replacements.json
+memorize-words-app/assets/audio/
